@@ -1,4 +1,9 @@
 === Spectrograms for reports and documentation===
+====File names====
     genus-species-yyyymmdd-hhmmss.png
 '''Example:''' 
     eptesicus-nilssonii-20160401-221157.png
+==== Spectogram titles ====
+    <Genus species> - <peak frequency>KHz - FFT<length>/<frame size>%, <window>
+'''EXAMPLE:'''
+    Eptesicus nilssonii - 33.2KHz - FFT256/100%, FlatTop
