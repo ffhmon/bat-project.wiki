@@ -1,8 +1,13 @@
 === Spectrograms for reports and documentation===
 ====File names====
-    genus-species-yyyymmdd-hhmmss.png
+*Spectro software used for the spectrogram is coded in file name 
+** bexpl = BatExplorer
+** bscop = BatScope
+** kale = Kaleidoscope
+** avis = Avi Soft 
+    <Genus species> - <yyyymmdd-hhmmss>_<spectro software>.png  
 '''Example:''' 
-    eptesicus-nilssonii-20160401-221157.png
+    eptesicus-nilssonii-20160401-221157_bex.png
 ==== Spectogram titles ====
     <Genus species> - <peak frequency>KHz - FFT<length>/<frame size>%, <window>
 '''EXAMPLE:'''
